@@ -1,0 +1,13 @@
+{
+  "name": "@yann510/ss-search",
+  "version": "1.11.0",
+  "description": "The most basic, yet powerful text search.",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yann510/ss-search"
+  },
+  "exports": "./mod.ts",
+  "license": "MIT"
+}
+
+

@@ -1,0 +1,8 @@
+{
+  "name": "@yann510/ss-search",
+  "imports": {
+    "lodash-es": "npm:lodash-es@^4.17.21"
+  }
+}
+
+

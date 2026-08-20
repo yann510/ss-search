@@ -1,0 +1,27 @@
+name: Publish to JSR
+
+on:
+  workflow_dispatch:
+  push:
+    tags:
+      - 'ss-search-v*.*.*'
+
+jobs:
+  publish:
+    name: Publish ss-search to JSR
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: ss-search
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Deno
+        uses: denoland/setup-deno@v1
+        with:
+          deno-version: v1.x
+
+      - name: Publish
+        run: deno publish --token=${{ secrets.JSR_TOKEN }}
+
