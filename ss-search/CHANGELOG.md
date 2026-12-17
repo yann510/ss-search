@@ -1,3 +1,7 @@
+## 1.13.15 (2026-12-17)
+
+This was a version bump only for ss-search to align it with other projects, there were no code changes.
+
 ## 1.13.14 (2026-12-11)
 
 This was a version bump only for ss-search to align it with other projects, there were no code changes.
